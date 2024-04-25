@@ -1,1 +1,1 @@
-Welcome to the music wiki!
+There's no point for wiki to exist if documentation is a part of the repository itself (and that's actually better.)
